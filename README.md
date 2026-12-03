@@ -1,3 +1,5 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0-draft/.github/main/images/marks/claude-english-coach-dark.png"><img alt="" src="https://raw.githubusercontent.com/0-draft/.github/main/images/marks/claude-english-coach-light.png" width="96"></picture>
+
 # claude-english-coach
 
 A template repo for learning English with [Claude Code](https://code.claude.com/docs/en/overview). Write to Claude in English, get corrections, and keep every mistake and new word in plain Markdown so you can review them later.
